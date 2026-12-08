@@ -28,3 +28,14 @@ public class Main
 		System.out.println(a);
 	}
 }
+
+4.to print float value only last 3digits
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    float a =obj.nextFloat();
+		System.out.printf("%.3f",a);
+	}
+}
