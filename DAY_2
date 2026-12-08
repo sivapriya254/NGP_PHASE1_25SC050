@@ -5,3 +5,15 @@ public class Main
 		System.out.println("NGP \"CS\" batch");
 	}
 }
+
+
+2.printing unit digit
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int a =obj.nextInt();
+		System.out.println(a%10);
+	}
+}
