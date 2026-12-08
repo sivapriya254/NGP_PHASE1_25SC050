@@ -50,3 +50,53 @@ public class Main
 		System.out.println(a);
 	}
 }
+
+check given number equals to zero
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int a =obj.nextInt();
+	    if(a==0){
+		System.out.println("equal");
+	    }
+	    else{
+	        System.out.println("not equal");
+	    }
+	} 
+	
+}
+to find graetest number
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int a =obj.nextInt();
+	    int b =obj.nextInt();
+	    if(a>b){
+		System.out.println(a+"is greater");
+	    }
+	    else{
+	        System.out.println(b+"is grater");
+	    }
+	} 
+	
+}
+
+to find divisible by 3
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int a =obj.nextInt();
+		if(a%3==0) 
+			System.out.println("DIVISIBLE BY 3");
+		else  
+			System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+a%3);
+	}
+}
+
