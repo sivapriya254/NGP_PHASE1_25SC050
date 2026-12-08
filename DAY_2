@@ -39,3 +39,14 @@ public class Main
 		System.out.printf("%.3f",a);
 	}
 }
+
+5.to print the character
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    char a =obj.next().charAt(0);
+		System.out.println(a);
+	}
+}
