@@ -14,3 +14,59 @@ public class Main
 	}
 }
 
+switch case department
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int s=sc.nextInt();
+		switch(s) {
+		case(1):
+			System.out.println("CSE");
+			break;
+		case(2):
+			System.out.println("EEE");
+			break;
+		case(3):
+			System.out.println("CSBS");
+			break;
+		case(4):
+			System.out.println("CS");
+			break;
+		case(5):
+			System.out.println("AIML");
+			break;
+		default:
+		System.out.print("INVALID");
+
+		}
+	}
+}
+
+switchcase arithmetic operation
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int s=sc.nextInt();
+		int i=sc.nextInt();
+		char c=sc.next().charAt(0);
+		switch(c) {
+		case'+':
+			System.out.println(s+i);
+			break;
+		case'-':
+			System.out.println(s-i);
+			break;
+		case'*':
+			System.out.println(s*i);
+			break;
+		
+		default:
+		System.out.print("INVALID");
+
+		}
+	}
+}
