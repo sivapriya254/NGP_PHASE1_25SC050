@@ -70,3 +70,18 @@ public class Main
 		}
 	}
 }
+
+for loop
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int s=sc.nextInt();
+		int p=sc.nextInt();
+		for(int i=s; i<=p; i++) {
+			System.out.print(i+" ");
+		}
+
+	}
+}
