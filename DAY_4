@@ -1,1 +1,26 @@
+amstrong number 
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int temp=n,c=0,sum=0,d;
+	    while(n!=0)
+	    {
+	        n=n/10;
+	        c++;
+	    }
+	    n=temp;
+	    while(n!=0){
+	        d=n%10;
+	        sum=sum+(int)Math.pow(d,c);
+	        n=n/10;
+	    }
+	    if(sum==temp)
+	    System.out.print("armstrong number");
+	    else
+		System.out.println("not amstrong");
+	}
+}
 
