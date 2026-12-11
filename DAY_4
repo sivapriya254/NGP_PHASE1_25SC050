@@ -23,4 +23,427 @@ public class Main
 		System.out.println("not amstrong");
 	}
 }
+1. COUNT THE NUMBER OF PRIME DIGITS
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int cnt=0;
+while (n!=0){
+   int a = n%10;
+   if(a==2 || a==3 || a==5 || a==7){
+       cnt++;
+   }
+   n/=10;
+}
+System.out.println("Count : "+cnt);
+}
+}
+
+2.CHECK THE NUMBER IS A PRIME OR NOT (WITH MINUMUM ITERATION CONDITION)
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();  //27
+int cnt=0;
+for(int i=2;i<=n/2;i++){ //IF HALF OF THE NUMBER DOESN'T HAVE FACTOR THEN IT DOESN'T HAVE FACTOR IN ANOTHER HALF.(OTHER THAN 1 AND N)   //2 TO 26
+   if(n%i==0)  //27%3==0
+   cnt++;
+   break;  //TERMINATE THE LOOP WHEN WE FIND 1'S FACTOR IN THE GIVEN HALF
+}
+if(cnt==1)  //IF IT CONSIST 1 FACTOR OTHER THAN 0 AND N
+System.out.println(n+" is not a Prime number.");
+else
+System.out.println(n+" is a Prime number.");
+}
+}
+
+3.DISPLAY THE PRIME NUMBERS BETWEEN RANGE
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int m = sc.nextInt();
+while(n<=1){ //IF THE NUMBER IS LESS THAN OR EQUAL TO 1 MEANS. EG:N=0
+   n=n+1;
+}
+for(int i=n;i<=m;i++){
+   int c=0;
+   for(int j=2;j<=i/2;j++){
+       if(i%j==0){
+           c++;
+           break;
+       }
+   }
+ if(c==0)
+ System.out.print(i+" ");
+}
+}
+}
+
+4.ARMSTRONG NUMBER
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a = n;
+int temp = n;
+int sum = 0;
+int c=0;
+while(n!=0){
+   n/=10;
+   c++;
+}
+while(a!=0){
+   int d = a%10;
+   sum = sum+(int)Math.pow(d,c);
+   a/=10;
+}
+if(temp==sum){
+   System.out.println(sum+" is a Armstrong number.");
+}
+else{
+   System.out.println(temp+" is not a Armstrong number.");
+}
+}
+}
+
+
+(N=5 ; ROW,COL)
+BASE 1 : COL<N
+BASE 2 : COL<ROW
+BASE 3 : COL< N-ROW
+BASE 4 : 2*ROW-1
+
+5. BASE 1,3
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=0;a<n;a++){
+   System.out.print("\n");
+   for(b=0;b<n-a;b++)
+       System.out.print(" ");
+   for(b=0;b<n;b++)
+       System.out.print("*");
+}
+}
+}
+
+6.BASE 2,1
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=0;a<n;a++){
+   System.out.print("\n");
+   for(b=0;b<a;b++)
+       System.out.print(" ");
+   for(b=0;b<n;b++)
+       System.out.print("*");
+}
+}
+}
+
+7.BASE 3,2,3
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=0;a<n;a++){
+   System.out.print("\n");
+   for(b=0;b<n-a;b++)
+       System.out.print("*");
+   for(b=0;b<=a;b++)
+       System.out.print(" ");
+   for(b=0;b<n-a;b++)
+       System.out.print("*");
+}
+}
+}
+
+8.BASE 2,3,2
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=0;a<n;a++){
+   System.out.print("\n");
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+   for(b=0;b<n-a-1;b++)
+       System.out.print(" ");
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+}
+}
+}
+
+9. BASE 2 AND BASE 3
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=0;a<n-1;a++,System.out.println()){
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+}
+for(a=0;a<n;a++,System.out.println()){
+   for(b=0;b<n-a;b++)
+       System.out.print("*");
+}
+}
+}
+
+10. BASE 2,3,3,2
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=0;a<n;a++,System.out.println()){
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+   for(b=0;b<n-a-1;b++)
+       System.out.print(" ");
+   for(b=0;b<n-a-1;b++)
+       System.out.print(" ");
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+}
+}
+}
+
+11. BUTTERFLY (BASE 2,3,3,2 AND BASE 3,2,2,3)
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=0;a<n-1;a++,System.out.println()){
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+   for(b=0;b<n-a-1;b++)
+       System.out.print(" ");
+   for(b=0;b<n-a-1;b++)
+       System.out.print(" ");
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+}
+for(a=0;a<n;a++,System.out.println()){
+   for(b=0;b<n-a;b++)
+       System.out.print("*");
+   for(b=0;b<a;b++)
+       System.out.print(" ");
+   for(b=0;b<a;b++)
+       System.out.print(" ");
+   for(b=0;b<n-a;b++)
+       System.out.print("*");
+}
+
+}
+}
+
+12. HOLOGRAM DIAGRAM (BASE 3,2,2,3 AND BASE 2,3,3,2)
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+
+for(a=0;a<n-1;a++,System.out.println()){
+   for(b=0;b<n-a;b++)
+       System.out.print("*");
+   for(b=0;b<a;b++)
+       System.out.print(" ");
+   for(b=0;b<a;b++)
+       System.out.print(" ");
+   for(b=0;b<n-a;b++)
+       System.out.print("*");
+}
+for(a=0;a<n;a++,System.out.println()){
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+   for(b=0;b<n-a-1;b++)
+       System.out.print(" ");
+   for(b=0;b<n-a-1;b++)
+       System.out.print(" ");
+   for(b=0;b<=a;b++)
+       System.out.print("*");
+}
+
+}
+}
+
+13. BASE CASES USING NUMBER PATTERNS
+i) BASE 1
+import java.util.*;
+public class Main 11111
+{ 22222
+public static void main(String[] args) { 33333
+Scanner sc = new Scanner(System.in); 44444
+int n = sc.nextInt(); 55555
+int a,b;
+for(a=1;a<=n;a++,System.out.println()){
+   for(b=1;b<=n;b++)
+       System.out.print(a);
+}
+}
+}
+
+ii) BASE 2
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=1;a<=n;a++){
+   for(b=1;b<=a;b++)
+       System.out.print(a);
+   System.out.print("\n");
+}
+}
+}
+
+iii) BASE 3
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=1;a<=n;a++,System.out.println()){
+   for(b=1;b<=n-a+1;b++)
+       System.out.print(b);
+}
+}
+}
+
+iv) BASE
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=1;a<=n;a++,System.out.println()){
+   for(b=1;b<=a;b++){
+       System.out.print(b);
+   }
+}
+}
+}
+
+v)
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+int c=0;
+for(a=0;a<n;a++,System.out.println()){
+   for(b=0;b<=a;b++){
+       c++;
+       System.out.print(c+" ");
+   }
+}
+}
+}
+
+vi)
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+int c=0;
+for(a=0;a<n;a++,System.out.println()){
+   for(b=0;b<n;b++){
+       c++;
+       System.out.print(c+" ");
+   }
+}
+}
+}
+
+vii)
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=0;a<n-1;a++,System.out.println()){
+   for(b=0;b<=a;b++)
+       System.out.print(a+1);
+}
+for(a=n;a>0;a--,System.out.println()){
+   for(b=n;b>n-a;b--)
+       System.out.print(a);
+}
+}
+}
+
+viii)
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a,b;
+for(a=1;a<=n;a++,System.out.println()){
+   int c=0;
+   int d=1;
+   for(b=1;b<=a;b++){
+       if(a%2==0){
+       c+=2;
+       System.out.print(c+" ");
+       }
+       else{
+           System.out.print(d+" ");
+           d+=2;
+       }
+   }
+}
+}
+}
 
