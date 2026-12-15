@@ -1,1 +1,232 @@
+QUESTION-1 : STRING INTRODUCTION
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+System.out.print(s);
+}
+}
+
+QUESTION 2-STRING INTRODUCTION
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.next();
+System.out.print(s);
+}
+}
+
+QUESTION 3- FINDING STRING LENGTH
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+int c=0;
+for(char ch:s.toCharArray())
+c++;
+System.out.print(c);
+}
+}
+
+QUESTION 4- COUNTING NUMBER OF WORDS
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine().trim();
+int c=0;
+for(char ch:s.toCharArray()){
+   if(ch==' ')
+   c++;
+}
+System.out.print(c+1);
+}
+}
+
+QUESTION 5-COUNTING VOWELS
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+int c=0;
+for(char ch:s.toCharArray()){
+   if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+   c++;
+}
+System.out.print(c);
+}
+}
+
+QUSETION 6-COUNTING VOWELS METHOD 2
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine().toLowerCase();
+int c=0;
+for(char ch:s.toCharArray()){
+   if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+   c++;
+}
+System.out.print(c);
+}
+}
+
+QUESTION 7-UPER TO LOWER CASE
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+for(char ch:s.toCharArray()){
+   ch=(char)(ch+32);
+   System.out.print(ch);
+}
+
+}
+}
+
+QUESTION 8-TOOGLE THE STRING
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+for(char ch:s.toCharArray()){
+   if(Character.isUpperCase(ch)){
+   ch=(char)(ch+32);
+   System.out.print(ch);}
+   else if(Character.isLowerCase(ch)){
+       ch = (char)(ch-32);
+       System.out.print(ch);
+   }
+   else{
+       System.out.print(ch);
+   }
+}
+
+}
+}
+
+QUESTION 9- reverse the string
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+String rev=" ";
+for(char ch:s.toCharArray()){
+       rev = ch+rev;
+   
+}
+System.out.println(rev);
+
+}
+}
+
+QUESTION 10- TRAVERSE THE STRING USING ASCII
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+int a[]=new int[256];
+for(char ch:s.toCharArray()){
+      a[ch]++;
+}
+for(int i=0;i<256;i++){
+   if(a[i]==1)
+   System.out.println((char)(i));
+}
+
+
+}
+}
+
+QUESTION 11- SPECIFIC LETTER WITH FREQUENCY
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+int a[]=new int[256];
+for(char ch:s.toCharArray()){
+      a[ch]++;
+}
+for(int i=0;i<256;i++){
+   if(a[i]>=1)
+   System.out.println((char)(i)+"= "+a[i]);
+}
+
+
+}
+}
+
+QUESTION 12- PALINDROME
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s = sc.nextLine();
+String rev="";
+int a[]=new int[256];
+for(char ch:s.toCharArray()) {
+rev=ch+rev;
+}
+if(s.equals(rev))
+System.out.println("true");
+else
+System.out.println("false");
+
+
+}
+}
+
+QUESTION 13- STRINGBUILDER CONCEPT -APPENDING
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc=new Scanner(System.in);
+String s1=sc.nextLine();
+String s2=sc.nextLine();
+StringBuilder obj = new StringBuilder(s1);
+obj.append(s2);
+System.out.println(obj);
+}
+}
+
+QUESTION 14-DELETING ELEMENTS
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc=new Scanner(System.in);
+String s1=sc.nextLine();
+int s=sc.nextInt();
+int e=sc.nextInt();
+StringBuilder obj = new StringBuilder(s1);
+obj.delete(s,e);
+System.out.println(obj);
+}
+}
+
+QUESTION 15-
+
 
