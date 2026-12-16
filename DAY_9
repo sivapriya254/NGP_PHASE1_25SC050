@@ -1,1 +1,57 @@
+DEFUALT CONSTRUCTOR;
+class Main
+{ 
+	    int rollno;
+	    String name;
+	    Main(){
+	        System.out.print(rollno+" "+name);
+	    }
+	
+	public static void main(String[] args) {
+	    Main obj=new Main();
+	
+	}
+}
+PARAMETER CONSTRUCTOR;\
+import java.util.*;
+class Main
+{
+    int rollno;
+String name;
+Main(int r,String n){
+   this.rollno = r;
+   this.name = n;
+System.out.print(rollno+ " "+name);
+}
+public static void main(String [] args){
+   Scanner sc = new Scanner(System.in);
+   int r = sc.nextInt();
+   String n = sc.nextLine();
+   Main sc1 =  new Main(r,n);
+ 
+     }
+}
+AREA OF A RECTANGLE USING PARAMETER CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int length;
+    int breath;
+    Main(int l ,int b){
+        length = l;
+        breath = b;
+    }
+    void display(){
+        System.out.println(length * breath);
+    }
+   
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int l= sc.nextInt();
+   int b = sc.nextInt();
+   System.out.println("area of a rectangle");
+   Main obj = new Main(l,b);
+   obj.display();  
+}
+}
 
