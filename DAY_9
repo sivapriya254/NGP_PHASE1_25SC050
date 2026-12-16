@@ -54,4 +54,32 @@ public static void main(String[] args) {
    obj.display();  
 }
 }
+SIMPLE INTEREST
+import java.util.*;
+public class Main
+{
+    float p;
+    float r;
+    float t;
+    Main(float p ,float r, float t){
+        this.p = p;
+        this.r = r;
+        this.t = t;
+    }
+    void display(){
+        float si = (p*r*t)/100;
+        System.out.println(si);
+    }
+   
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   float p = sc.nextInt();
+   float r = sc.nextInt();
+   float t = sc.nextInt();
+   System.out.println("simple interest");
+   Main obj = new Main(p,r,t);
+   obj.display(); 
+}
+}
+
 
