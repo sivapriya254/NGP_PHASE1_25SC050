@@ -43,3 +43,36 @@ class Main {
 		System.out.println("bla bla");
 	}
 }
+hybrid
+class Grandfather {
+	void gen1() {
+		System.out.println("silver");
+	}
+}
+class father extends Grandfather {
+	void gen2() {
+		System.out.println("gold");
+	}
+}
+class son extends Grandfather{
+    void gen3(){
+        System.out.println("platinum");
+    }
+}
+class mother extends father{
+    void gen4(){
+        System.out.print("money");
+    }
+}
+class Main {
+	public static void main(String[]args) {
+	    
+		mother s=new mother();
+		s.gen1();
+		s.gen2();
+		s.gen4();
+		System.out.println("hybrid");
+		
+	
+	}
+}
