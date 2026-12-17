@@ -17,3 +17,29 @@ class Main {
 		System.out.print("bla bla");
 	}
 }
+multilevel
+class Grandfather {
+	void gen1() {
+		System.out.println("silver");
+	}
+}
+class father extends Grandfather {
+	void gen2() {
+		System.out.println("gold");
+	}
+}
+class son extends father{
+    void gen3(){
+        System.out.println("platinum");
+    }
+}
+class Main {
+	public static void main(String[]args) {
+	    
+		son s=new son();
+		s.gen1();
+		s.gen2();
+		s.gen3();
+		System.out.println("bla bla");
+	}
+}
