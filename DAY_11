@@ -1,1 +1,113 @@
+1. METHOD OVERLOADING BY USING DIFFERENT PARAMETERS.
+
+import java.util.*;
+class Main
+{
+    void add(int a ,int b ){
+        System.out.println(a+b);
+    }
+    void add(int a ,int b ,int c ){
+        System.out.println(a+b+c);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a =sc.nextInt();
+		int b = sc.nextInt();
+		int c = sc.nextInt();
+		Main m = new Main();
+		m.add(a,b);
+		m.add(a,b,c);
+	}
+}
+
+2. METHOD OVERLOADING BY USING DIFFERENT DATA TYPE.
+
+import java.util.*;
+class Main
+{
+    void display(int a ,float b ){
+        System.out.println(a+ " , " +b);
+    }
+    void display(double c , char d ){
+        System.out.println(c + " , " + d);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a =sc.nextInt();
+		float b = sc.nextFloat();
+		double c = sc.nextDouble();
+		char d = sc.next().charAt(0);
+		Main m = new Main();
+		m.display(a,b);
+		m.display(c,d);
+	}
+}
+
+3. METHOD OVERLOADING BY USING DIFFERENT ORDER OF PARAMETERS.
+
+import java.util.*;
+class Main
+{
+    void display(int a ,char b ){
+        System.out.println(a+ " , " +b);
+    }
+    void display(char b , int a){
+        System.out.println(b + " , " + a);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a =sc.nextInt();
+		char b = sc.next().charAt(0);
+		Main m = new Main();
+		m.display(a,b);
+		m.display(b,a);
+	}
+}
+method overloading to calculate marks:
+
+import java.util.*;
+class Student
+{
+	void Total(int m1,int m2 ) {
+		System.out.println(m1+m2);
+
+	}
+	void Total(int m1,int m2,int m3) {
+		System.out.println(m1+m2+m3);
+	}
+	void Total(int m1,int m2,int m3,int m4 ) {
+		System.out.println(m1+m2+m3+m4);
+	}
+
+		public static void main(String[] args) {
+			Scanner sc = new Scanner(System.in);
+			System.out.println("Enter the student name: ");
+			String name=sc.nextLine();
+			System.out.println("Enter the register number: ");
+            int reg=sc.nextInt();
+			Student s = new Student();
+			int n=sc.nextInt();
+			
+			if(n==1){
+				int m1 =sc.nextInt();
+				int m2 = sc.nextInt();
+				s.Total(m1,m2);
+			}
+			else if(n==2){
+				int m1 =sc.nextInt();
+				int m2 = sc.nextInt();
+				int m3 = sc.nextInt();
+				s.Total(m1,m2,m3);
+			}
+			else if(n==3) {
+			
+				int m1 =sc.nextInt();
+				int m2 = sc.nextInt();
+				int m3 = sc.nextInt();
+				int m4 = sc.nextInt();
+				s.Total(m1,m2,m3,m4);
+			}
+
+		}
+	}
 
