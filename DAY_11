@@ -223,3 +223,59 @@ class Main{
         c.pay();
     }
 }
+
+import java.util.*;
+class shape {
+    void area(double r) {
+    }
+
+    void area(int h, int b) {
+    }
+
+    
+}
+class circle extends shape {
+	void area(double r) {
+		System.out.println(3.14*r*r);
+	}
+
+}
+class triangle extends shape {
+	void area(int h,int b) {
+		System.out.println(0.5*h*b);
+	}
+
+}
+class rectangle extends shape {
+	void area(int m,int n) {
+		System.out.println(m*n);
+	}
+override
+
+}
+class Main {
+	public static void main(String[]args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("enter the raduis:");
+		double r=sc.nextDouble();
+		System.out.println("Area of a circle:");
+		shape s=new circle();
+		s.area(r);
+
+		System.out.println("enter the height:");
+		int h=sc.nextInt();
+		System.out.println("enter the base:");
+		int b=sc.nextInt();
+		System.out.println("Area of a triangle:");
+		shape a=new triangle();
+		a.area(h,b);
+
+		System.out.println("enter the breadth:");
+		int m=sc.nextInt();
+		System.out.println("enter the length");
+		int n=sc.nextInt();
+		System.out.println("Area of a rectangle:");
+		shape j=new rectangle();
+		j.area(m,n);
+	}
+}
