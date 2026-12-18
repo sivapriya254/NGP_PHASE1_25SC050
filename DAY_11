@@ -110,4 +110,116 @@ class Student
 
 		}
 	}
+import java.util.*;
+class Student{
+    String name;
+    int regno;
+    Student(String n,int r)
+    {
+        this.name=n;
+        this.regno=r;
+    }
+   int calculateTotal(int m1, int m2)
+    {
+        return m1+m2;
+    }
+    int calculateTotal(int m1, int m2, int m3)
+    {
+        return m1+m2+m3;
+    }
+    int calculateTotal(int m1, int m2, int m3, int m4)
+    {
+        return m1+m2+m3;
+    }
+    void display(int total)
+    {
+        System.out.println(" -----student details-------");
+        System.out.println("Student Name: "+name);
+ System.out.println("Enter  Student Register Name: "+regno);
+        System.out.println("Total Marks : "+total);
+        
+    }
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+System.out.println("Enter Student Name:");
+        String name =obj.nextLine();
+System.out.println("Enter  Student Register Name:");  
+        int rno=obj.nextInt();
+        Student s=new Student(name,rno);
+System.out.println("Enter no of subjects");
+int n=obj.nextInt();
+int total=0;
+int m1,m2,m3,m4;
+switch(n)
+{
+    case 2:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        total=s.calculateTotal(m1,m2);
+        break;
+    case 3:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        System.out.print("Enter Mark 3 :");
+         m3=obj.nextInt();
+        total=s.calculateTotal(m1,m2,m3);
+        break;
+        case 4:
+        System.out.print("Enter Mark 1 :");
+         m1=obj.nextInt();
+        System.out.print("Enter Mark 2 :");
+         m2=obj.nextInt();
+        System.out.print("Enter Mark 3 :");
+         m3=obj.nextInt();
+        System.out.print("Enter Mark 4 :");
+         m4=obj.nextInt();
+        total=s.calculateTotal(m1,m2,m3,m4);
+        break;
+        default:
+        System.out.print("Invalid Input");
+        
+        
+}
+s.display(total);
+    }
+}
 
+
+
+
+
+OVERRIDING CONCEPT;
+
+Method Overriding (Runtime Polymorphism)
+
+class Payment{
+    void pay(){
+        System.out.print("payment processed by the bank");
+    }
+    
+}
+class gpay extends Payment{
+    void pay(){
+        System.out.println("pin is required");
+    }
+    
+}
+class creditcard extends Payment{
+    void pay(){
+        System.out.println("validity is important");
+    }
+    
+}
+
+class Main{
+    public static void main(String[]args){
+        Payment g=new gpay();
+        g.pay();
+        Payment c=new creditcard();
+        c.pay();
+    }
+}
