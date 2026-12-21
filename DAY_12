@@ -1,1 +1,60 @@
+ARRAYLIST 
 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner sc =new Scanner(System.in);
+	    int i,n;
+	    n=sc.nextInt();
+	    for(i=0;i<n;i++)
+	    obj.add(sc.nextInt());
+		System.out.println(obj);
+		obj.add(1,50);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+		obj.set(3,59);
+		System.out.println(obj);
+		obj.remove(Integer.valueOf(100));
+		System.out.println(obj);
+		System.out.println(obj.size());
+			System.out.println(obj.contains(10));
+			//obj.clear();
+				System.out.println(obj);
+				
+		System.out.println(obj.isEmpty());
+		System.out.println(obj.indexOf(44));
+		System.out.println(obj.lastIndexOf(33));
+		
+		
+	}
+}
+
+linked list  function ask anyone
+
+
+import java.util.*;
+public class Student
+{
+	public static void main(String[] args) {
+	    ArrayList<Integer> obj=new ArrayList();
+	    Scanner sc =new Scanner(System.in);
+	    int m;
+	    int total=0;
+	    int n=sc.nextInt();
+	    System.out.println("Enter"+n+"subject mrks:");
+	    for(int i=0;i<n;i++){
+	        obj.add(sc.nextInt());
+	    }
+	    for(int marks:obj){
+	        System.out.println(marks+" ");
+	        total+=marks;
+	    }
+	    System.out.println("total marks:"+total);
+	    double avg=(double)(total/n);
+	    System.out.println("average:"+avg);
+	    
+	}
+}
