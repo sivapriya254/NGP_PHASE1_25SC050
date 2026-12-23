@@ -375,7 +375,8 @@ null
 [10]
 
 ....................................................................................................................................................
-1. addFirst()
+  ARRAYDEQUEUE 
+  1. addFirst()
 Inserts an element at the beginning (front) of the deque.
 Explanation: Every new element is inserted at the front.
 
