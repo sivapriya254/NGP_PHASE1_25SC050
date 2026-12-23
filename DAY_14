@@ -43,3 +43,26 @@ OUTPUT;;;
 8
 21
 ...........................................................................................................................................................................
+POWER OF NUMBER
+import java.util.*;
+class Main{
+    
+    static int power(int x,int n){
+        if(n==0)
+        return 1;
+        return x*power(x,n-1);
+    }
+    
+    public static void main(String[]args){
+        Scanner sc=new Scanner(System.in);
+        int x=sc.nextInt();
+        int n=sc.nextInt();
+        System.out.print(power(x,n));
+        
+    }
+    
+}
+OUTPUT;
+2
+3
+>8
