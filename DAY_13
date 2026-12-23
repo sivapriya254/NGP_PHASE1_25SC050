@@ -375,3 +375,570 @@ null
 [10]
 
 ....................................................................................................................................................
+1. addFirst()
+Inserts an element at the beginning (front) of the deque.
+Explanation: Every new element is inserted at the front.
+
+2. addLast()
+Inserts an element at the end (rear) of the deque.
+
+3. offerFirst()
+Inserts an element at the front and returns true if insertion is successful.
+
+4. offerLast()
+Inserts an element at the rear and returns true if insertion is successful.
+
+5. add()
+Adds an element at the end of the deque.
+
+6. offer()
+Adds an element at the end and returns a boolean value.
+
+7. removeFirst()
+Removes and returns the first element.
+
+8. removeLast()
+Removes and returns the last element.
+
+9. pollFirst()
+Removes and returns the first element.
+If the deque is empty, it returns null.
+
+10. pollLast()
+Removes and returns the last element.
+If the deque is empty, it returns null.
+
+11. remove()
+Removes the first element of the deque.
+
+12. getFirst()
+Returns the first element without removing it.
+
+13. getLast()
+Returns the last element without removing it.
+
+14. peekFirst()
+Returns the first element without removing it.
+Returns null if the deque is empty.
+
+15. peekLast()
+Returns the last element without removing it.
+Returns null if the deque is empty.
+
+16. peek()
+Returns the first element without removing it.
+
+17. size()
+Returns the number of elements in the deque.
+
+18. isEmpty()
+Checks whether the deque is empty.
+Returns true if empty; otherwise, returns false.
+
+19. contains()
+Checks whether a particular element exists in the deque.
+
+20. clear()
+Removes all elements from the deque.
+
+21. removeFirstOccurrence()
+Removes the first occurrence of the specified element.
+
+22. removeLastOccurrence()
+Removes the last occurrence of the specified element.
+
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        ArrayDeque<Integer> dq = new ArrayDeque<>();
+        dq.addFirst(10);
+        dq.addFirst(20);
+        System.out.println("1. addFirst(): " + dq);
+        dq.addLast(30);
+        System.out.println("2. addLast(): " + dq);
+        dq.offerFirst(40);
+        System.out.println("3. offerFirst(): " + dq);
+        dq.offerLast(50);
+        System.out.println("4. offerLast(): " + dq);
+        dq.add(60);
+        System.out.println("5. add(): " + dq);
+        dq.offer(70);
+        System.out.println("6. offer(): " + dq);
+        System.out.println("7. removeFirst(): " +
+                           dq.removeFirst());
+        System.out.println("Deque: " + dq);
+        System.out.println("8. removeLast(): " +
+                           dq.removeLast());
+        System.out.println("Deque: " + dq);
+        System.out.println("9. pollFirst(): " +
+                           dq.pollFirst());
+        System.out.println("Deque: " + dq);
+        System.out.println("10. pollLast(): " +
+                           dq.pollLast());
+        System.out.println("Deque: " + dq);
+        System.out.println("11. remove(): " +
+                           dq.remove());
+        System.out.println("Deque: " + dq);
+        dq.add(10);
+        dq.add(20);
+        dq.add(30);
+        dq.add(10);
+        System.out.println("Current Deque: " + dq);
+        System.out.println("12. getFirst(): " +
+                           dq.getFirst());
+        System.out.println("13. getLast(): " +
+                           dq.getLast());
+        System.out.println("14. peekFirst(): " +
+                           dq.peekFirst());
+        System.out.println("15. peekLast(): " +
+                           dq.peekLast());
+        System.out.println("16. peek(): " +
+                           dq.peek());
+        System.out.println("17. size(): " +
+                           dq.size());
+        System.out.println("18. isEmpty(): " +
+                           dq.isEmpty());
+        System.out.println("19. contains(20): " +
+                           dq.contains(20));
+        dq.removeFirstOccurrence(10);
+        System.out.println("20. removeFirstOccurrence(10): "
+                           + dq);
+        dq.removeLastOccurrence(10);
+        System.out.println("21. removeLastOccurrence(10): "+ dq);
+        dq.clear();
+        System.out.println("22. clear(): " + dq);
+        System.out.println("23. isEmpty() after clear: "
+                           + dq.isEmpty());
+        System.out.println("24. offer(100): " +
+                           dq.offer(100));
+        System.out.println("Final Deque: " + dq);
+    }
+}
+
+OUTPUT:
+
+1. addFirst(): [20, 10]
+2. addLast(): [20, 10, 30]
+3. offerFirst(): [40, 20, 10, 30]
+4. offerLast(): [40, 20, 10, 30, 50]
+5. add(): [40, 20, 10, 30, 50, 60]
+6. offer(): [40, 20, 10, 30, 50, 60, 70]
+7. removeFirst(): 40
+Deque: [20, 10, 30, 50, 60, 70]
+8. removeLast(): 70
+Deque: [20, 10, 30, 50, 60]
+9. pollFirst(): 20
+Deque: [10, 30, 50, 60]
+10. pollLast(): 60
+Deque: [10, 30, 50]
+11. remove(): 10
+Deque: [30, 50]
+Current Deque: [30, 50, 10, 20, 30, 10]
+12. getFirst(): 30
+13. getLast(): 10
+14. peekFirst(): 30
+15. peekLast(): 10
+16. peek(): 30
+17. size(): 6
+18. isEmpty(): false
+19. contains(20): true
+20. removeFirstOccurrence(10): [30, 50, 20, 30, 10]
+21. removeLastOccurrence(10): [30, 50, 20, 30]
+22. clear(): []
+23. isEmpty() after clear: true
+24. offer(100): true
+Final Deque: [100]
+
+                                   PRIORITYQUEUE
+
+A. Insertion Methods
+1. add()
+Inserts an element into the PriorityQueue.
+
+Syntax:
+pq.add(element);
+
+
+Example:
+PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+pq.add(30);
+pq.add(10);
+pq.add(20);
+
+System.out.println(pq);
+
+
+Output:
+[10, 30, 20]
+
+
+2. offer()
+Inserts an element into the PriorityQueue.
+
+Returns true if insertion is successful.
+pq.offer(40);
+pq.offer(5);
+
+System.out.println(pq);
+
+
+Output:
+[5, 10, 20, 40, 30]
+
+
+B. Deletion Methods
+3. remove()
+Removes and returns the highest-priority element (smallest element by default).
+
+Throws an exception if the queue is empty.
+PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+pq.add(30);
+pq.add(10);
+pq.add(20);
+
+System.out.println(pq.remove());
+
+System.out.println(pq);
+
+
+Output:
+10
+[20, 30]
+
+
+4. poll()
+Removes and returns the highest-priority element.
+
+Returns null if the queue is empty.
+System.out.println(pq.poll());
+
+
+Output:
+20
+
+
+5. clear()
+Removes all elements from the PriorityQueue.
+pq.clear();
+
+System.out.println(pq);
+
+
+Output:
+[]
+
+
+C. Accessing Methods
+6. peek()
+Returns the highest-priority element without removing it.
+PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+pq.add(30);
+pq.add(10);
+pq.add(20);
+
+System.out.println(pq.peek());
+
+
+Output:
+10
+
+
+7. element()
+Returns the highest-priority element without removing it.
+
+Throws an exception if the queue is empty.
+System.out.println(pq.element());
+
+
+Output:
+10
+
+
+D. Searching Methods
+8. contains()
+Checks whether an element exists in the PriorityQueue.
+
+Returns true if the element is present.
+System.out.println(pq.contains(20));
+System.out.println(pq.contains(50));
+
+
+Output:
+true
+false
+
+
+9. remove(Object)
+Removes the specified element from the PriorityQueue.
+pq.remove(20);
+
+System.out.println(pq);
+
+
+Output:
+[10, 30]
+
+
+E. Other Important Methods
+10. size()
+Returns the number of elements.
+System.out.println(pq.size());
+
+
+Output:
+2
+
+
+11. isEmpty()
+Checks whether the PriorityQueue is empty.
+System.out.println(pq.isEmpty());
+
+
+Output:
+false
+
+
+12. toArray()
+Converts the PriorityQueue into an array.
+Object[] arr = pq.toArray();
+
+System.out.println(Arrays.toString(arr));
+
+
+Output:
+[10, 30]
+
+
+13. iterator()
+Returns an iterator to traverse the elements.
+Iterator<Integer> it = pq.iterator();
+
+while (it.hasNext()) {
+    System.out.println(it.next());
+}
+
+
+Note: Iterator traversal does not guarantee priority order.
+14. comparator()
+Returns the comparator used to order the elements.
+
+Returns null when the queue uses natural ordering.
+System.out.println(pq.comparator());
+
+
+Output:
+null
+
+
+15. addAll()
+Adds all elements from another collection.
+PriorityQueue<Integer> pq1 = new PriorityQueue<>();
+pq1.add(10);
+pq1.add(20);
+
+PriorityQueue<Integer> pq2 = new PriorityQueue<>();
+pq2.add(30);
+pq2.add(40);
+
+pq1.addAll(pq2);
+
+System.out.println(pq1);
+
+
+Output:
+[10, 20, 30, 40]
+
+
+16. containsAll()
+Checks whether all elements of another collection are present.
+System.out.println(pq1.containsAll(pq2));
+
+
+Output:
+true
+
+
+17. removeAll()
+Removes all elements that are also present in another collection.
+pq1.removeAll(pq2);
+
+System.out.println(pq1);
+
+
+Output:
+[10, 20]
+
+
+18. retainAll()
+Retains only the elements that are present in another collection.
+PriorityQueue<Integer> pq1 = new PriorityQueue<>();
+pq1.add(10);
+pq1.add(20);
+pq1.add(30);
+
+PriorityQueue<Integer> pq2 = new PriorityQueue<>();
+pq2.add(20);
+pq2.add(30);
+
+pq1.retainAll(pq2);
+
+System.out.println(pq1);
+
+
+Output:
+[20, 30]
+
+
+19. forEach()
+Performs an operation on every element.
+pq.forEach(x -> System.out.println(x));
+
+
+Note: The traversal order is not guaranteed to be sorted.
+20. toString()
+Returns a string representation of the PriorityQueue.
+System.out.println(pq.toString());
+
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+        // 1. add()
+        pq.add(30);
+        pq.add(10);
+        pq.add(20);
+        System.out.println("1. add(): " + pq);
+
+        // 2. offer()
+        pq.offer(40);
+        System.out.println("2. offer(): " + pq);
+
+        // 3. peek()
+        System.out.println("3. peek(): " + pq.peek());
+
+        // 4. element()
+        System.out.println("4. element(): " + pq.element());
+
+        // 5. contains()
+        System.out.println("5. contains(20): " +
+                           pq.contains(20));
+
+        // 6. size()
+        System.out.println("6. size(): " + pq.size());
+
+        // 7. isEmpty()
+        System.out.println("7. isEmpty(): " +
+                           pq.isEmpty());
+
+        // 8. remove()
+        System.out.println("8. remove(): " + pq.remove());
+        System.out.println("Queue: " + pq);
+
+        // 9. poll()
+        System.out.println("9. poll(): " + pq.poll());
+        System.out.println("Queue: " + pq);
+
+        // 10. remove(Object)
+        pq.remove(40);
+        System.out.println("10. remove(40): " + pq);
+
+        // 11. toArray()
+        Object[] arr = pq.toArray();
+        System.out.println("11. toArray(): " +
+                           Arrays.toString(arr));
+
+        // 12. iterator()
+        System.out.print("12. iterator(): ");
+        Iterator<Integer> it = pq.iterator();
+
+        while (it.hasNext()) {
+            System.out.print(it.next() + " ");
+        }
+        System.out.println();
+
+        // 13. comparator()
+        System.out.println("13. comparator(): " +
+                           pq.comparator());
+
+        // 14. addAll()
+        PriorityQueue<Integer> pq2 = new PriorityQueue<>();
+        pq2.add(50);
+        pq2.add(60);
+
+        pq.addAll(pq2);
+        System.out.println("14. addAll(): " + pq);
+
+        // 15. containsAll()
+        System.out.println("15. containsAll(): " +
+                           pq.containsAll(pq2));
+
+        // 16. removeAll()
+        pq.removeAll(pq2);
+        System.out.println("16. removeAll(): " + pq);
+
+        // 17. retainAll()
+        PriorityQueue<Integer> pq3 = new PriorityQueue<>();
+        pq3.add(10);
+        pq3.add(20);
+        pq3.add(70);
+
+        pq.retainAll(pq3);
+        System.out.println("17. retainAll(): " + pq);
+
+        // 18. forEach()
+        System.out.print("18. forEach(): ");
+        pq.forEach(x -> System.out.print(x + " "));
+        System.out.println();
+
+        // 19. toString()
+        System.out.println("19. toString(): " +
+                           pq.toString());
+
+        // 20. clear()
+        pq.clear();
+        System.out.println("20. clear(): " + pq);
+
+        System.out.println("After clear, isEmpty(): " +
+                           pq.isEmpty());
+    }
+}
+
+OUTPUT:
+
+1. add(): [10, 30, 20]
+2. offer(): [10, 30, 20, 40]
+3. peek(): 10
+4. element(): 10
+5. contains(20): true
+6. size(): 4
+7. isEmpty(): false
+8. remove(): 10
+Queue: [20, 30, 40]
+9. poll(): 20
+Queue: [30, 40]
+10. remove(40): [30]
+11. toArray(): [30]
+12. iterator(): 30
+13. comparator(): null
+14. addAll(): [30, 50, 60]
+15. containsAll(): true
+16. removeAll(): [30]
+17. retainAll(): [30]
+18. forEach(): 30
+19. toString(): [30]
+20. clear(): []
+After clear, isEmpty():
+
+
+
+..............................................................................................................................................................
