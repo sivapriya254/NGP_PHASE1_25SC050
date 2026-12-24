@@ -1,4 +1,4 @@
-RECURSIVE ARRAY SUM;
+                                                                 RECURSIVE ARRAY SUM;
 
 import java.util.*;
 class Main
@@ -25,7 +25,7 @@ OP;;;;
 ..................................................................................................................................................................................
 
 
-RECURSION TO FIND THE MAXIMUM ELEMENT IN THE ARRAY
+                                                   RECURSION TO FIND THE MAXIMUM ELEMENT IN THE ARRAY
 
 import java.util.*;
 class Main
@@ -55,3 +55,6 @@ OP;;
 32 67 221 65
 221
 ..........................................................................................................................................................................
+                                                           
+					4									   
+														   REVERSE THE ARRAY USING RECURSIVE
