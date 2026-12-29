@@ -274,4 +274,227 @@ public class Main {
         m.display();
     }
 }
-.......................................................................................................................................................															  
+.....................................................................................................................................................................
+                                         Circular Singly Linked List – Insertion at a Given Position (IAP).
+										 
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int data) {
+        this.data = data;
+        this.next = null;
+    }
+}
+
+public class Main {
+    Node head, temp;
+
+    void insert(int data) {
+        Node n = new Node(data);
+
+        if(head == null) {
+            head = n;
+            temp = n;
+            temp.next = head;
+        }
+        else {
+            temp.next = n;
+            temp = n;
+            temp.next = head;
+        }
+    }
+
+    void display() {
+        if(head == null) {
+            System.out.println("list is empty");
+        }
+        else {
+            temp = head;
+
+            do {
+                System.out.print(temp.data + " ");
+                temp = temp.next;
+            } while(temp != head);
+        }
+    }
+
+    void IAP(int ele, int pos) {
+        Node a = new Node(ele);
+
+        if(pos < 1) {
+            System.out.println("invalid position");
+            return;
+        }
+
+        if(pos == 1) {
+            if(head == null) {
+                head = a;
+                temp = a;
+                a.next = head;
+            }
+            else {
+                a.next = head;
+                head = a;
+                temp.next = head;
+            }
+            return;
+        }
+
+        temp = head;
+
+        for(int i = 1; i < pos-1; i++) {
+            temp = temp.next;
+
+            if(temp == head) {
+                System.out.println("invalid position");
+                return;
+            }
+        }
+
+        a.next = temp.next;
+        temp.next = a;
+
+        if(temp == this.temp) {
+            this.temp = a;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Main m = new Main();
+
+        int data = sc.nextInt();
+
+        while(data != -1) {
+            m.insert(data);
+            data = sc.nextInt();
+        }
+
+        int ele = sc.nextInt();
+        int pos = sc.nextInt();
+
+        m.IAP(ele, pos);
+        m.display();
+    }
+}
+..................................................................................................................................................................
+                                                        Circular Doubly Linked List – Insertion at a Given Position (IAP).
+
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next, prev;
+
+    Node(int data) {
+        this.data = data;
+        this.next = null;
+        this.prev = null;
+    }
+}
+
+public class Main {
+    Node head, temp;
+
+    void insert(int data) {
+        Node n = new Node(data);
+
+        if(head == null) {
+            head = n;
+            temp = n;
+            n.next = head;
+            n.prev = head;
+        }
+        else {
+            temp.next = n;
+            n.prev = temp;
+            n.next = head;
+            head.prev = n;
+            temp = n;
+        }
+    }
+
+    void display() {
+        if(head == null) {
+            System.out.println("list is empty");
+        }
+        else {
+            temp = head;
+
+            do {
+                System.out.print(temp.data + " ");
+                temp = temp.next;
+            } while(temp != head);
+        }
+    }
+
+    void IAP(int ele, int pos) {
+        Node a = new Node(ele);
+
+        if(pos < 1) {
+            System.out.println("invalid position");
+            return;
+        }
+
+        if(pos == 1) {
+            if(head == null) {
+                head = a;
+                temp = a;
+                a.next = head;
+                a.prev = head;
+            }
+            else {
+                a.next = head;
+                a.prev = temp;
+                temp.next = a;
+                head.prev = a;
+                head = a;
+            }
+            return;
+        }
+
+        Node current = head;
+
+        for(int i = 1; i < pos-1; i++) {
+            current = current.next;
+
+            if(current == head) {
+                System.out.println("invalid position");
+                return;
+            }
+        }
+
+        a.next = current.next;
+        a.prev = current;
+        current.next.prev = a;
+        current.next = a;
+
+        if(current == temp) {
+            temp = a;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Main m = new Main();
+
+        int data = sc.nextInt();
+
+        while(data != -1) {
+            m.insert(data);
+            data = sc.nextInt();
+        }
+
+        int ele = sc.nextInt();
+        int pos = sc.nextInt();
+
+        m.IAP(ele, pos);
+        m.display();
+    }
+}
+............................................................................................................................................................................
