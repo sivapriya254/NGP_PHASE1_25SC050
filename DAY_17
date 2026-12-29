@@ -58,6 +58,220 @@ class Main
 	}
 }
 ...................................................................................................................................................................................
-
+                                              Insertion of a Node at a Given Position in a Singly Linked List (IAP).
 
                                                            
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int data) {
+        this.data = data;
+        this.next = null;
+    }
+}
+
+public class Main {
+    Node head, temp;
+
+    void insert(int data) {
+        Node n = new Node(data);
+
+        if(head == null) {
+            head = n;
+            temp = n;
+        }
+        else {
+            temp.next = n;
+            temp = n;
+        }
+    }
+
+    void display() {
+        if(head == null) {
+            System.out.println("list is empty");
+        }
+        else {
+            Node current = head;
+
+            while(current != null) {
+                System.out.print(current.data + " ");
+                current = current.next;
+            }
+        }
+    }
+
+    void IAP(int ele, int pos) {
+        Node a = new Node(ele);
+
+        if(pos == 1) {
+            a.next = head;
+            head = a;
+
+            if(temp == null) {
+                temp = a;
+            }
+            return;
+        }
+
+        temp = head;
+
+        for(int i = 1; i < pos-1; i++) {
+            if(temp == null) {
+                System.out.println("invalid position");
+                return;
+            }
+            temp = temp.next;
+        }
+
+        if(temp == null) {
+            System.out.println("invalid position");
+            return;
+        }
+
+        a.next = temp.next;
+        temp.next = a;
+
+        if(a.next == null) {
+            temp = a;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Main m = new Main();
+
+        int data = sc.nextInt();
+
+        while(data != -1) {
+            m.insert(data);
+            data = sc.nextInt();
+        }
+
+        int ele = sc.nextInt();
+        int pos = sc.nextInt();
+
+        m.IAP(ele, pos);
+        m.display();
+    }
+}
+............................................................................................................................................................................
+                                                              Doubly Linked List – Insertion at a Position
+
+
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next, prev;
+
+    Node(int data) {
+        this.data = data;
+        this.next = null;
+        this.prev = null;
+    }
+}
+
+public class Main {
+    Node head, temp;
+
+    void insert(int data) {
+        Node n = new Node(data);
+
+        if(head == null) {
+            head = n;
+            temp = n;
+        }
+        else {
+            temp.next = n;
+            n.prev = temp;
+            temp = n;
+        }
+    }
+
+    void display() {
+        if(head == null) {
+            System.out.println("list is empty");
+        }
+        else {
+            Node current = head;
+
+            while(current != null) {
+                System.out.print(current.data + " ");
+                current = current.next;
+            }
+        }
+    }
+
+    void IAP(int ele, int pos) {
+        Node a = new Node(ele);
+
+        if(pos < 1) {
+            System.out.println("invalid position");
+            return;
+        }
+
+        if(pos == 1) {
+            a.next = head;
+
+            if(head != null) {
+                head.prev = a;
+            }
+            else {
+                temp = a;
+            }
+
+            head = a;
+            return;
+        }
+
+        temp = head;
+
+        for(int i = 1; i < pos-1; i++) {
+            if(temp == null) {
+                System.out.println("invalid position");
+                return;
+            }
+            temp = temp.next;
+        }
+
+        if(temp == null) {
+            System.out.println("invalid position");
+            return;
+        }
+
+        a.next = temp.next;
+        a.prev = temp;
+
+        if(temp.next != null) {
+            temp.next.prev = a;
+        }
+        else {
+            temp = a;
+        }
+
+        temp.next = a;
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Main m = new Main();
+
+        int data = sc.nextInt();
+
+        while(data != -1) {
+            m.insert(data);
+            data = sc.nextInt();
+        }
+
+        int ele = sc.nextInt();
+        int pos = sc.nextInt();
+
+        m.IAP(ele, pos);
+        m.display();
+    }
+}
+.......................................................................................................................................................															  
